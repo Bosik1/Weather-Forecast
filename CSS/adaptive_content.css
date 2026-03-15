@@ -1,0 +1,129 @@
+@media (max-width:581px) {
+ .city_name{
+  width: 80%;
+ }
+ .box_weather_hour{
+  gap: 10px;
+ }
+ .hour_box{
+  padding: 30px;
+  justify-content: center;
+  align-items: center;
+ }
+ .separate_line_box{
+  justify-content: center;
+ }
+}
+
+@media (max-width:445px) {
+  html, body {
+    width: 100%;
+    min-height: 100vh;
+  }
+  .weather_forecast_box{
+    padding-top: 80px;
+  }
+  .weather_forecast{
+    align-items: center;
+    justify-content: center;
+  }
+  .weather_box {
+    max-height: 216px;
+    border-radius: 40px;
+    
+  }
+  .upper_info{
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+    padding-top: 25px;
+    padding-left: 12px;
+    max-height: 100px;
+  }
+  .bottom_info{
+    padding: 0;
+    justify-content: left;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+    padding-left: 12px;
+  }
+  .stats_box{
+    width: 100%;
+    max-width: 310px;
+    flex-direction: column;
+    background: none;
+    box-shadow: none;
+    height: 90px;
+    padding: 0px;
+    
+  }
+  .for_adaptive{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-right: 20px;
+    padding-top: 10px;
+  }
+  div .day{
+    font-family: Roboto;
+    font-size: 2.2rem;
+  }
+  div .date{
+    font-size: 1.5rem;
+  }
+  .wet_wind{
+    padding: 0px;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    justify-content: left;
+    gap: 16px;
+  }
+ .weather_img img {
+    width: 102px;
+    padding-top: 15px;
+  }
+  .for_adaptive_bottom{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .temperature{
+    font-size: 1.2rem;
+    margin-bottom: 0;
+  }
+  .feel_like_humidity {
+    margin-bottom: 0;
+  }
+  .feels{
+    display: none;
+  }
+  .hour_box{
+    padding-left: 12px;
+    padding-right: 12px;
+    gap: 10px;
+  }
+  .box_weather_hour img{
+    width: 90px;
+  }
+  .text_weather{
+    display: none;
+  }
+  .box_weather_hour{
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  .date_box{
+    flex-direction: row;
+    gap: 25px;
+    align-items: center;
+  }
+  .day_hour{
+    font-size: 2rem;
+    margin: 0;
+  }
+  .flex_box{
+    width: 100%;
+    max-width: 400px;
+  }
+}

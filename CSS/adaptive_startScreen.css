@@ -1,0 +1,218 @@
+@media (max-width:1890px) {
+  .weather_forecast {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    align-self: center;
+  }
+}
+
+@media (max-width:1700px) {
+  .weather_forecast {
+    grid-template-columns: 1fr 1fr 1fr ;
+    justify-content: center;
+    align-self: center;
+  }
+}
+
+@media (max-width:1650px) {
+  .hour_box{
+    max-width: 650px;
+    min-width: 280px;
+    width: 100%;
+    height: 100%;
+    max-height: 2600px;
+    flex-direction: column;
+    align-items: baseline;
+  }
+  .box_weather_hour{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 600px;
+    width: 100%;
+    margin-right: 0px;
+  }
+  .separate_line_box{
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 0px;
+    padding-top: 30px;
+    width: 100%;
+  }
+  .line{
+    max-width: 560px;
+    min-width: 250px;
+    width: 100%;
+    height: 8px;
+    margin-right: 0px;
+    margin-bottom: 20px;
+  }
+  .date_box{
+    padding-left: 30px;
+ }
+}
+
+@media (max-width:1300px) {
+  .weather_forecast {
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-self: center;
+  }
+  .weather_box:last-child:nth-child(odd) {
+    grid-column: 1 / -1;  
+    justify-self: center; 
+  }
+  .header{
+    justify-content: baseline;
+  }
+}
+@media (max-width:1100px) {
+  .return-button{
+    position: fixed;
+    right: 2%;
+    top: 34%;
+    bottom: 90%;
+  }
+}
+@media (max-width:1000px) {
+  html, body{
+    min-width: 300px;
+  }
+  .logo{
+    justify-content: baseline;
+    margin-right: 20px;
+  }
+  h1{
+    max-width: 220px;
+  }
+  .return-button{
+    right: 41%;
+    top: 25%;
+    button{
+      font-size: 1rem;
+    }
+  }
+  .return-button{
+    position: fixed;
+    right: 2%;
+    top: 25%;
+    button{
+      font-size: 40px;
+    }
+  }
+}
+
+@media (max-width:730px) {
+  .weather_forecast {
+    grid-template-columns: 1fr;
+  }
+  html, body{
+    min-width: 300px;
+  }
+  .header{
+    justify-content: baseline;
+    flex-direction: column;
+    padding: 1rem;
+   
+    justify-content: baseline;
+    min-height: 160px;
+  }
+  h1{
+    font-size: 3rem;
+    flex: 1;
+    margin: 0;
+    white-space: nowrap;
+  }
+  .logo{
+    padding-left: 4px;
+    width: 100%;
+    justify-content: baseline;
+    align-items: center;
+    margin: 0px;
+    flex: 1;
+  }
+  img{
+    width: 60px;
+  }
+  .logo_img{
+    position: absolute;
+    right: 8%;
+  }
+  .header-elements{
+    justify-content: right;
+    padding-right: 0px;
+  }
+  button{
+    font-size: 0.8rem;
+  }
+  .search-inner{
+    max-width: 400px;
+    min-width: 200px;
+  }
+  .text{
+   font-size: 1.8rem;
+  }
+  .hour-W{
+    margin-right: 0px;
+  }
+  .return-button{
+    right: 2%;
+    top: 38%;
+    button{
+      border: white solid 3px;
+    }
+}
+}
+
+@media (max-width:581px) {
+  h1{
+    font-size: 2.1rem;
+  }
+  button{
+    font-size: 0.7rem;
+  }
+  .text{
+   font-size: 1.2rem;
+  }
+  .return-button{
+    bottom: 15%;
+    top: 80%;
+  }
+}
+
+@media (max-width:420px) {
+  h1{
+    font-size: 1.8rem;
+  }
+  .text{
+   font-size: 1.1rem;
+  }
+  .search_block{
+    padding: 10px;
+  }
+
+}
+
+@media (max-width:330px) {
+  h1{
+    font-size: 1.4rem;
+  }
+  .text{
+   font-size: 0.9rem;
+  }
+  .search_block{
+    padding: 10px;
+  }
+  .search_block input {
+    &::placeholder{
+      font-size: 1.1rem;
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference){
+  html{
+    scroll-behavior: smooth;
+  }
+}

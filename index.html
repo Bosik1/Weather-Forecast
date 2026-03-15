@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <link rel="icon" href="/images/Logo/weather_32x32_transparent.png" type="image/png">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="stylesheet" href="CSS/weather_forecast.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="CSS/adaptive_startScreen.css">
+  <link rel="stylesheet" href="CSS/adaptive_content.css">
+</head>
+<body>
+  <div class="container">
+
+    <header class="header">
+      <div class="logo">
+        <h1>Weather Forecast</h1>
+        <img src="images/SVG/day_partial_cloud.svg" alt="logo" id="logo_img" class="logo_img">
+      </div>
+      <div class="header-elements">
+        <button id="button_hourly_weather" class="hour-W">Погодинна погода</button>
+        <div class="lang-section">
+          <button id="eu-lang-butt">ENG</button>
+          <p>|</p>
+          <button id="ua-lang-butt">UA</button>
+        </div>
+      </div>
+
+    </header>
+
+    <div class="return-button">
+      <button id="js-return-button"><i class="fa-solid fa-angle-left"></i>
+    </div>
+
+    <section class="start_screen">
+      <div class="search_block">
+        <div class="search-inner">
+          <input type="text" name="city" id="js-input" class="search-input" placeholder="Введіть назву міста">
+          <button class="search-btn" id="js-search-btn" aria-label="Пошук">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+      <div class="text">Введіть назву міста для прогнозу погоди</div>
+    </section>
+
+    <main class="weather_forecast_box">
+
+      <div class="city_name">
+        <h2 class="js-city-name">Львів</h2>
+      </div>
+
+      <div class="flex_box">
+        <div class="weather_forecast" id="js-weather-block">
+ 
+        </div>
+      </div>
+      
+      
+      <div class="hour_weather_forecast">
+        <div class="hour_box" id="js-hour-creates">
+        </div>
+      </div>
+
+    </main>
+
+    <footer class="footer"></footer>
+  </div>
+  
+<script type="module" src="script.js"></script>
+<script src="info.js" type="module"></script>
+</body>
+</html>
+
